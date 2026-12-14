@@ -22,6 +22,7 @@
 ### Username Hunt
  - [Namechk](https://namechk.com/)
  - [WhatsMyName](https://whatsmyname.app/)
+ - [UserSearch](https://usersearch.com/) — Username, email and phone research through public sources and integrated premium data in one platform. Some username searches need no account; full access requires an account and premium data is paid.
  - [NameCheckup](https://namecheckup.com/)
  - [Project Sherlock](https://github.com/sherlock-project/sherlock) [Social Media]
 
